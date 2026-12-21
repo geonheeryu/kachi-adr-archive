@@ -2,7 +2,7 @@
 
 [kachi](https://github.com/geonheeryu/kachi)에서 결정이 현행 문서에 반영되어 끝난 ADR을 보관한다.
 
-- 지금 유효한 결정과 대체 관계는 kachi `README.md`의 ADR 목록에 있다. 이 저장소에는 목록을 두지 않는다.
+- 지금 유효한 결정과 대체 관계는 kachi `docs/decisions/README.md`의 ADR 목록에 있다. 이 저장소에는 목록을 두지 않는다.
 - 지금 동작은 kachi의 `docs/` 현행 문서를 본다.
 - 파일 이름은 kachi에서 쓰던 이름 그대로다.
 - 이관할 때 파일 제목 아래에 보관 안내 한 줄을 더한다.
